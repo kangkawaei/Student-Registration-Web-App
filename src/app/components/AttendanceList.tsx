@@ -25,7 +25,8 @@ export function AttendanceList() {
   const fetchAttendance = async () => {
     try {
       setIsRefreshing(true);
-      const response = await fetch("http://localhost:8000/attendance");
+      const apiUrl = import.meta.env.VITE_API_URL || "http://localhost:8000";
+      const response = await fetch(`${apiUrl}/attendance`);
       if (!response.ok) throw new Error("Failed to fetch");
       const data = await response.json();
       setAttendanceData(data);
@@ -54,7 +55,8 @@ export function AttendanceList() {
 
   const handleExport = async () => {
     try {
-      const response = await fetch("http://localhost:8000/export");
+      const apiUrl = import.meta.env.VITE_API_URL || "http://localhost:8000";
+      const response = await fetch(`${apiUrl}/export`);
       const data = await response.json();
       
       // สร้าง JSON file
