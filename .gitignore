@@ -1,0 +1,41 @@
+# Node modules
+node_modules/
+package-lock.json
+npm-debug.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.Python
+
+# Environment variables (SECRET!)
+.env
+.env.local
+.env.*.local
+backend_python/.env
+
+# Database
+*.db
+attendance.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+
+# Temp
+.tmp/
+tmp/
